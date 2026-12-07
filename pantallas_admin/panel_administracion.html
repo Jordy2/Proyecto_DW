@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de Empleo</title>
+    <link rel="shortcut icon" href="/imagenes/Logo/UGLOGO.png" type="image/x-icon">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div class="logo_nombre">
+            <div class="logo">
+                <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            </div>
+            <div class="nombre">
+                <p class="texto_logo">Bolsa de Empleo</p>
+                <p class="sub_texto_logo">Universitario</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Inicio</a></li>
+                <li><a href="/pantallas_empresa/panel_empresa.html" class="nav-link active">Resumen y reportes</a></li>
+            </ul>
+        </nav>
+        <div class="btns-autenticacion">
+            <a class="btn-iniciar_sesion" href="/autenticacion/iniciar_sesion.html">Iniciar sesión</a>
+            <a class="btn-registrarse" href="/autenticacion/registrarse.html">Crear cuenta</a>
+        </div>
+    </header>
+    <main class="contenedor">
+        <div class="encabezado-vacantes">
+            <h1>Administración y reportes</h1>
+            <div class="encabezado-texto">
+                <p>
+                Supervisa usuarios, ofertas laborales, estadisticas generales y sectores del mercado laboral.
+                </p>
+                <div class="generar_reporte">
+                    <button type="button" id="btn-generar_reporte">
+                        <img src="/iconos/reporte.svg" alt="reporte">
+                        Generar reporte
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="tarjetas-admin_datos">
+            <div class="tarjeta-usuarios_registrados">
+                <p>Usuarios registrados</p>
+                <p class="admin_datos">1,248</p>
+            </div>
+            <div class="tarjeta-empresas_verificadas">
+                <p>Empresas verificadas</p>
+                <p class="admin_datos">42</p>
+            </div>
+            <div class="tarjeta-vacantes_activas">
+                <p>Vacantes activas</p>
+                <p class="admin_datos" id="cantidad-vacantes_activas">68</p>
+            </div>
+            <div class="tarjeta-postulaciones_mes">
+                <p>Postulaciones del mes</p>
+                <p class="admin_datos">312</p>
+            </div>
+        </div>
+        <div class="tab-menu_admin">
+            <button type="button" class="active">Categorías</button>
+            <button type="button">Usuarios</button>
+            <button type="button">Vacantes</button>
+        </div>
+      <div class="filtro-crear_categoria">
+        <div class="filtros-categorias">
+            <div>
+                <div class="input-busqueda_categoria">
+                    <img src="/iconos/lupa.svg" alt="lupa" />
+                    <input type="text" name="filtro-categoria" id="filtro-categoria" placeholder="Buscar categoría" />
+                </div>
+            </div>
+            <div>
+                <select name="sector" id="sector">
+                    <option value="todas" selected>Todas</option>
+                </select>
+            </div>
+        </div>
+        <div class="crear-categoria">
+            <input type="text" name="nueva_categoria" id="nueva_categoria" placeholder="Nueva categoría">
+            <button type="button" id="btn-crear_categoria">Crear</button>
+        </div>
+      </div>
+        <table class="tabla-categorias">
+            <thead>
+                <tr>
+                    <th>Categoría / Sector</th>
+                    <th>Vacantes en uso</th>
+                    <th>Estado</th>
+                    <th>Acciónes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Tecnología</td>
+                    <td>28</td>
+                    <td>
+                        <p class="estado-categorias">Activa</p>
+                    </td>
+                    <td>
+                        <button type="button" class="btn-accion" id="btn-editar_categoria">Editar</button>
+                        <button type="button" class="btn-accion" id="btn-desactivar_categoria">Desactivar</button>
+                        <button type="button" class="btn-accion" id="btn-eliminar_categoria">Eliminar</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <footer>
+        <div>
+            <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            <p>Bolsa de Empleo Universitaria | Plataforma para estudiantes, graduados y empresas</p>
+        </div>
+        <p>Soporte: empleos@ug.edu.ec</p>
+    </footer>
+</body>
+</html>

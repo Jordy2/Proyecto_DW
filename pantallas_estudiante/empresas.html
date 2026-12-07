@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de Empleo</title>
+    <link rel="shortcut icon" href="/imagenes/Logo/UGLOGO.png" type="image/x-icon">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div class="logo_nombre">
+            <div class="logo">
+                <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            </div>
+            <div class="nombre">
+                <p class="texto_logo">Bolsa de Empleo</p>
+                <p class="sub_texto_logo">Universitario</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Inicio</a></li>
+                <li><a href="/pantallas_estudiante/buscador_vacantes.html">Vacantes</a></li>
+                <li><a href="/pantallas_estudiante/mis_postulaciones.html">Mis Postulaciones</a></li>
+                <li><a href="/pantallas_estudiante/empresas.html" class="nav-link active">Empresas</a></li>
+            </ul>
+        </nav>
+        <div class="btns-autenticacion">
+            <a class="btn-iniciar_sesion" href="/autenticacion/iniciar_sesion.html">Iniciar sesión</a>
+            <a class="btn-registrarse" href="/autenticacion/registrarse.html">Crear cuenta</a>
+        </div>
+    </header>
+    <main class="contenedor">
+      <div class="encabezado-vacantes">
+        <h1>Empresas aliadas</h1>
+        <div class="encabezado-texto">
+          <p>
+            Conoce los perfiles empresariales verificados, su sector y las vacantes que tienen activas.
+          </p>
+          <p class="empresas_registradas">6 empresas registradas</p>
+        </div>
+      </div>
+      <div class="filtros-empresas">
+        <div>
+          <label for="filtro-empresa">Nombre de empresa o palabra clave</label>
+          <div class="input-busqueda_empresa">
+            <img src="/iconos/lupa.svg" alt="lupa" />
+            <input type="text" name="filtro-empresa" id="filtro-empresa" placeholder="Ej. TechAnde, software, banca..." />
+          </div>
+        </div>
+        <div>
+          <label for="sector">Sector</label>
+          <select name="sector" id="sector">
+            <option value="todos" selected>Todos los sectores</option>
+          </select>
+        </div>
+        <div>
+          <label for="ciudad">Ciudad</label>
+          <select name="ciudad" id="ciudad">
+            <option value="todos" selected>Todos</option>
+          </select>
+        </div>
+      </div>
+      <section class="seccion-empresas">
+        <div class="lista-empresas">
+          <div class="tarjeta-empresa">
+            <div class="avatar-nombre_empresa">
+                <div class="avatar-empresa">
+                    <p>TA</p>
+                </div>
+                <div class="encabezado-tarjeta-empresa">
+                    <h3 class="nombre_empresa">Tech Andes S.A.</h3>
+                    <p>Tech Andes S.A. Quito</p>
+                </div>
+            </div>
+            <p class="cantidad-vacante">1 vacante</p>
+          </div>
+        </div>
+        <div class="informacion-empresa">
+          <div class="encabezado-informacion_empresa">
+            <div class="avatar-informacion_empresa">
+                <p>TA</p>
+            </div>
+            <div class="encabezado-nombre_empresa">
+              <div class="nombre-verificaion_empresa">
+                <h2>Tech Andes S.A.</h2>
+                <div class="verificacion">
+                    <img src="/iconos/verificada.svg" alt="verificado">
+                    <p>Verificada</p>
+                </div>
+              </div>
+              <p class="sub-texto-nombre_empresa">Tecnologia Quito 50-200 colaboradores</p>
+            </div>
+          </div>
+          <div class="contenido_empresa">
+            <div class="descripcion_empresa">
+              <h3>Sobre la empresa</h3>
+              <p>
+                Empresa ecuatoriana dedicada al desarrollo de soluciones web y plataformas educativas <br> 
+                para instituciones de América Latina, con programas activos de pasantías para estudiantes universitarios.
+              </p>
+            </div>
+            <div class="contacto_empresa">
+                <div class="sitio-web">
+                    <p>Sitio Web</p>
+                    <a href="">techandes.ec</a>
+                </div>
+                <div class="correo_empresa">
+                    <p>Contacto de selección</p>
+                    <p class="correo">talento@techandes.ec</p>
+                </div>
+            </div>
+          </div>
+          <div class="final_empresa">
+            <div class="encabezado-final_empresa">
+                <h3>Vacantes activas</h3>
+                <p>1 vacante</p>
+            </div>
+            <div class="vacante_activa">
+                <div>
+                    <h3>Desarrollador Frontend Jr.</h3>
+                    <p>Remoto $650 / mes</p>
+                </div>
+                <button type="button">Ver vacante</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+        <div>
+            <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            <p>Bolsa de Empleo Universitaria | Plataforma para estudiantes, graduados y empresas</p>
+        </div>
+        <p>Soporte: empleos@ug.edu.ec</p>
+    </footer>
+</body>
+</html>

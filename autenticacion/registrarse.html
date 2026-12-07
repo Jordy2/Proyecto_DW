@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de Empleo</title>
+    <link rel="shortcut icon" href="/imagenes/Logo/UGLOGO.png" type="image/x-icon">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div class="logo_nombre">
+            <div class="logo">
+                <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            </div>
+            <div class="nombre">
+                <p class="texto_logo">Bolsa de Empleo</p>
+                <p class="sub_texto_logo">Universitario</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Inicio</a></li>
+                <li>
+                    <a href="/index.html" class="ayuda">
+                        <img src="/iconos/ayuda.svg" alt="ayuda">
+                        Ayuda
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="contenedor">
+        <div class="contenerdor-login_registro">
+            <form class="formulario-login_registro">
+                <h2>Registrarse</h2>
+                <p>
+                    Registrate en pocos pasos para conectar con <br>
+                    oportunidades laborales.
+                </p>
+                <div class="tab-tipo_perfil">
+                    <label>Tipo de perfil</label>
+                    <div>
+                        <button type="button" class="active">
+                            <img src="/iconos/estudiante.svg" alt="estudiante">
+                            Estudiante
+                        </button>
+                        <button type="button">
+                            <img src="/iconos/graduado.svg" alt="graduado">
+                            Graduado
+                        </button>
+                        <button type="button">
+                            <img src="/iconos/empresa_2.svg" alt="estudiante">
+                            Empresa
+                        </button>
+                    </div>
+                </div>
+                <div class="campos-formulario-registro">
+                    <div class="campo-nombre_completo">
+                        <label for="nombre-completo">Nombre completo</label>
+                        <input type="text" name="nombre-completo" id="nombre-completo" placeholder="Ej. Fernanda Reyes Ponce">
+                    </div>
+                    <div class="campo-correo_electronico">
+                        <label for="correo-electronico">Correo electrónico</label>
+                        <div class="input-correo">
+                            <img src="/iconos/correo.svg" alt="correo">
+                            <input type="text" name="correo-electronico" id="correo-electronico" placeholder="nombre@universidad.edu.ec">
+                        </div>
+                    </div>
+                    <div class="campo-contrasena_registrar">
+                        <div class="input-contrasena-registrar">
+                            <label for="contrasena">Contraseña</label>
+                            <input type="password" name="contrasena" id="contrasena" placeholder="Minimo 8 caracteres">
+                        </div>
+                        <div class="input-contrasena-registrar">
+                            <label for="repetir-contrasena">Confirmar Contraseña</label>
+                            <input type="password" name="repetir-contrasena" id="repetir-contrasena" placeholder="Repita la contraseña">
+                        </div>
+                    </div>
+                    <button type="submit" id="btn-crear_cuenta">Crear Cuenta</button>
+                </div>
+                <div class="pie-formulario_registro">
+                    <p>¿Ya tienes cuenta?</p>
+                    <a href="">Iniciar sesión</a>
+                </div>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            <p>Bolsa de Empleo Universitaria | Plataforma para estudiantes, graduados y empresas</p>
+        </div>
+        <p>Soporte: empleos@ug.edu.ec</p>
+    </footer>
+</body>
+</html>

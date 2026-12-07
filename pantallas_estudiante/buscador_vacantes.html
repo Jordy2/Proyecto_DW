@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bolsa de Empleo</title>
+    <link
+      rel="shortcut icon"
+      href="/imagenes/Logo/UGLOGO.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="encabezado">
+      <div class="logo_nombre">
+        <div class="logo">
+          <img src="/imagenes/Logo/UGLOGO.png" alt="logo" />
+        </div>
+        <div class="nombre">
+          <p class="texto_logo">Bolsa de Empleo</p>
+          <p class="sub_texto_logo">Universitario</p>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="/index.html">Inicio</a></li>
+          <li>
+            <a
+              href="/pantallas_estudiante/buscador_vacantes.html"
+              class="nav-link active"
+              >Vacantes</a
+            >
+          </li>
+          <li>
+            <a href="/pantallas_estudiante/mis_postulaciones.html"
+              >Mis Postulaciones</a
+            >
+          </li>
+          <li><a href="/pantallas_estudiante/empresas.html">Empresas</a></li>
+        </ul>
+      </nav>
+      <div class="btns-autenticacion">
+            <a class="btn-iniciar_sesion" href="/autenticacion/iniciar_sesion.html">Iniciar sesión</a>
+            <a class="btn-registrarse" href="/autenticacion/registrarse.html">Crear cuenta</a>
+      </div>
+    </header>
+    <main class="contenedor">
+      <div class="encabezado-vacantes">
+        <h1>Explorar vacantes</h1>
+        <div class="encabezado-texto">
+          <p>
+            Encuentra pasantías y empleos verificados según tu carrera,
+            modalidad y rango salarial.
+          </p>
+          <p class="vacantes_disponibles">6 vacantes disponibles</p>
+        </div>
+      </div>
+      <div class="filtros-vacantes">
+        <div>
+          <p>Cargo, empresa o requisito</p>
+          <div class="input-busqueda">
+            <img src="/iconos/lupa.svg" alt="lupa" />
+            <input type="text" name="filtro-cargo" id="filtro-cargo" placeholder="Ej. Frontend, React" />
+          </div>
+        </div>
+        <div>
+          <p>Categoría</p>
+          <select name="categoria" id="categoria">
+            <option value="todas" selected>Todas</option>
+          </select>
+        </div>
+        <div>
+          <p>Tipo de empleo</p>
+          <select name="tipo-empleo" id="tipo-empleo">
+            <option value="todos" selected>Todos</option>
+          </select>
+        </div>
+        <div>
+          <p>Modalidad</p>
+          <select name="modalidad" id="modalidad">
+            <option value="todas" selected>Todas</option>
+          </select>
+        </div>
+        <div>
+          <p>Ubicación</p>
+          <select name="ubicacion" id="ubicacion">
+            <option value="todas" selected>Todas</option>
+          </select>
+        </div>
+        <div>
+          <p>Salario min.</p>
+          <select name="salario-min" id="salario-min">
+            <option value="cualquiera" selected>Cualquiera</option>
+          </select>
+        </div>
+        <button type="button">
+          <img src="/iconos/filtro-off.svg" alt="filtro-off" />
+        </button>
+      </div>
+      <section class="seccion-vacantes">
+        <div class="lista-vacantes">
+          <div>
+            <div class="encabezado-tarjeta-vacante">
+              <h3>Desarrollador Frontend Jr.</h3>
+              <p>$650 / mes</p>
+            </div>
+            <p class="nombre_empresa">Tech Andes S.A. Quito</p>
+            <div class="filtros">
+              <p class="tipo-empleo">Remoto</p>
+              <p class="categoria">Tecnologia</p>
+            </div>
+          </div>
+        </div>
+        <div class="informacion-vacante">
+          <div class="encabezado-informacion_vacante">
+            <div>
+              <div class="categoria-empleo_vacante">
+                <p class="categoria">Tecnologia</p>
+                <p>Pasantia Tiempo Parcial</p>
+              </div>
+              <div class="nombre-empresa_vacante">
+                <h2>Desarrollador Frontend Jr.</h2>
+                <p>Tech Andes S.A. Quito</p>
+              </div>
+            </div>
+            <div class="precio-modalida_vacante">
+              <p class="precio">$650 / mes</p>
+              <p>Modalidad: Remoto</p>
+            </div>
+          </div>
+          <div class="contenido_vacante">
+            <div class="descripcion_vacante">
+              <h3>Descripción del puesto</h3>
+              <p>
+                Apoyarás al equipo de producto en el desarrollo de interfaces
+                web accesibles con HTML, <br />
+                CSS y JavaScript moderno, participando en revisiones semanales
+                de código.
+              </p>
+            </div>
+            <div class="requisitos_vacante">
+              <h3>Requisitos Principales</h3>
+              <ul>
+                <li>
+                  Estudiante de últimos semestres o graduado en Ingeniería en
+                  Sistemas.
+                </li>
+                <li>
+                  Conocimientos sólidos en HTML, Tailwind CSS y JavaScript.
+                </li>
+                <li>Disponibilidad de 30 horas semanales.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="final_vacante">
+            <p>Publicada hace 2 días</p>
+            <button type="button">Postular ahora</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <img src="/imagenes/Logo/UGLOGO.png" alt="logo" />
+        <p>
+          Bolsa de Empleo Universitaria | Plataforma para estudiantes, graduados
+          y empresas
+        </p>
+      </div>
+      <p>Soporte: empleos@ug.edu.ec</p>
+    </footer>
+  </body>
+</html>

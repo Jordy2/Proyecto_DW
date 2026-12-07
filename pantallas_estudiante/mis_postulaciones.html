@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de Empleo</title>
+    <link rel="shortcut icon" href="/imagenes/Logo/UGLOGO.png" type="image/x-icon">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div class="logo_nombre">
+            <div class="logo">
+                <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            </div>
+            <div class="nombre">
+                <p class="texto_logo">Bolsa de Empleo</p>
+                <p class="sub_texto_logo">Universitario</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Inicio</a></li>
+                <li><a href="/pantallas_estudiante/buscador_vacantes.html">Vacantes</a></li>
+                <li><a href="/pantallas_estudiante/mis_postulaciones.html" class="nav-link active">Mis Postulaciones</a></li>
+                <li><a href="/pantallas_estudiante/empresas.html">Empresas</a></li>
+            </ul>
+        </nav>
+        <div class="btns-autenticacion">
+            <a class="btn-iniciar_sesion" href="/autenticacion/iniciar_sesion.html">Iniciar sesión</a>
+            <a class="btn-registrarse" href="/autenticacion/registrarse.html">Crear cuenta</a>
+        </div>
+    </header>
+    <main class="contenedor">
+        <div class="encabezado-postulaciones">
+            <h1>Mis Postulaciones</h1>
+            <div class="encabezado-texto">
+                <p>
+                Consulta tu historial y el estado actualizado de cada proceso de selección.
+                </p>
+                <p class="postulaciones_registradas">5 postulaciones registradas</p>
+            </div>
+        </div>
+        <div class="tarjetas-estado_postulacion">
+            <div class="tarjeta-estado_pendiente">
+                <p>Pendientes</p>
+                <p class="cantidad_postulacion">1</p>
+            </div>
+            <div class="tarjeta-estado_revision">
+                <p>En revisión</p>
+                <p class="cantidad_postulacion" id="cantidad-en_revision">2</p>
+            </div>
+            <div class="tarjeta-estado_revision">
+                <p>Aceptadas</p>
+                <p class="cantidad_postulacion">1</p>
+            </div>
+            <div>
+                <p>Rechazadas</p>
+                <p class="cantidad_postulacion">1</p>
+            </div>
+        </div>
+        <div class="filtro-estado_postulacion">
+            <button type="button" class="active">Todas</button>
+            <button type="button">Pendiente</button>
+            <button type="button">En revisión</button>
+            <button type="button">Aceptada</button>
+            <button type="button">Rechazada</button>
+        </div>
+        <table class="tabla-mis_postulaciones">
+            <thead>
+                <tr>
+                    <th>Vacante y empresa</th>
+                    <th>Modalidad</th>
+                    <th>Fecha</th>
+                    <th>Estado</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <h4>Desarollador Frontend Jr.</h4>
+                        <p>TechAndes S.A. Quito</p>
+                    </td>
+                    <td>Remoto</td>
+                    <td>04 dic 2026</td>
+                    <td>
+                        <p class="estado-postulacion">En revisión</p>
+                    </td>
+                    <td>
+                        <button type="button" class="btn-accion">Retirar</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <footer>
+        <div>
+            <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            <p>Bolsa de Empleo Universitaria | Plataforma para estudiantes, graduados y empresas</p>
+        </div>
+        <p>Soporte: empleos@ug.edu.ec</p>
+    </footer>
+</body>
+</html>

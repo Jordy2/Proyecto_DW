@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de Empleo</title>
+    <link rel="shortcut icon" href="/imagenes/Logo/UGLOGO.png" type="image/x-icon">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div class="logo_nombre">
+            <div class="logo">
+                <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            </div>
+            <div class="nombre">
+                <p class="texto_logo">Bolsa de Empleo</p>
+                <p class="sub_texto_logo">Universitario</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Inicio</a></li>
+                <li><a href="/pantallas_empresa/panel_empresa.html" class="nav-link active">Vacantes y postulaciones</a></li>
+            </ul>
+        </nav>
+        <div class="btns-autenticacion">
+            <a class="btn-iniciar_sesion" href="/autenticacion/iniciar_sesion.html">Iniciar sesión</a>
+            <a class="btn-registrarse" href="/autenticacion/registrarse.html">Crear cuenta</a>
+        </div>
+    </header>
+    <main class="contenedor">
+        <div class="encabezado-vacantes">
+            <h1>Gestión de vacantes y postulantes</h1>
+            <div class="encabezado-texto">
+                <p>
+                Publica ofertas laborales, administra disponibilidad y evalúa a los candidatos universitarios.
+                </p>
+                <div class="publicar_vacante">
+                    <button type="button" id="btn-agregar_vacante">
+                        <img src="/iconos/agregar.svg" alt="agregar">
+                        Publicar vacante
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="tarjetas-estados">
+            <div class="tarjeta-estado_activas">
+                <p>Vacantes activas</p>
+                <p class="cantidad_datos" id="cantidad-vacantes_activas">3</p>
+            </div>
+            <div class="tarjeta-postulaciones_recibidas">
+                <p>Postulaciones recibidas</p>
+                <p class="cantidad_datos">2</p>
+            </div>
+            <div class="tarjeta-estado_revision">
+                <p>En revisión</p>
+                <p class="cantidad_datos">4</p>
+            </div>
+        </div>
+        <div class="tab-menu">
+            <button type="button" class="active">Mis vacantes</button>
+            <button type="button">Postulantes recibidos</button>
+        </div>
+        <table class="tabla-vacantes">
+            <thead>
+                <tr>
+                    <th>Vacante</th>
+                    <th>Categoría</th>
+                    <th>Salario</th>
+                    <th>Postulantes</th>
+                    <th>Estado</th>
+                    <th>Acciónes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <h4>Desarollador Frontend Jr.</h4>
+                        <p>Remoto Pasantía</p>
+                    </td>
+                    <td>Tecnología</td>
+                    <td>$650 / mes</td>
+                    <td>6</td>
+                    <td>
+                        <p class="estado-vacantes">En revisión</p>
+                    </td>
+                    <td>
+                        <button type="button" class="btn-accion" id="btn-editar">Editar</button>
+                        <button type="button" class="btn-accion" id="btn-desactivar">Desactivar</button>
+                        <button type="button" class="btn-accion" id="btn-eliminar">Eliminar</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <footer>
+        <div>
+            <img src="/imagenes/Logo/UGLOGO.png" alt="logo">
+            <p>Bolsa de Empleo Universitaria | Plataforma para estudiantes, graduados y empresas</p>
+        </div>
+        <p>Soporte: empleos@ug.edu.ec</p>
+    </footer>
+</body>
+</html>

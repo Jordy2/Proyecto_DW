@@ -1,0 +1,1570 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #006096;
+    color: #2c2c2c;
+    height: 100vh;
+}
+
+/*Encabezado*/
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 200px;
+}
+
+.logo_nombre {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: #F7F9FF;
+    border-radius: 12px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.nombre p{
+    margin: 5px 0;
+    font-weight: 600;
+}
+
+.texto_logo {
+    color: #F7F9FF;
+    font-size: 16px;
+}
+
+.sub_texto_logo {
+    color: #BFDDFD;
+    font-size: 12px;
+}
+
+/* Menu de Navegacion (Nav)*/
+nav {
+    display: flex;
+    align-items: center;
+    width: 50%;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    list-style: none;
+    width: 100%;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+ul li a {
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #F7F9FF;
+    transition: background-color 0.3s ease-in-out;
+}
+
+ul li a:hover {
+    background-color: #007ABD;
+}
+
+.nav-link.active {
+    background-color: #007ABD;
+}
+
+/*Botones de Iniciar sesion y Registrarse*/
+.btns-autenticacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 260px;
+    gap: 12px;
+}
+
+.btns-autenticacion a {
+    width: 120px;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-iniciar_sesion {
+    background-color: transparent;
+    color: #F7F9FF;
+}
+
+.btn-iniciar_sesion:hover {
+    background-color: #F7F9FF;
+    color: #006096;
+}
+
+.btn-registrarse {
+    background-color: #F7F9FF;
+    color: #006096;
+}
+
+.btn-registrarse:hover {
+    background-color: #007ABD;
+    color: #F7F9FF;
+}
+
+/* Contenido Principal */
+.contenedor {
+    flex: 1;
+    padding: 50px 200px;
+    background-color: #FFFFFE;
+    border-radius: 12px 12px 0 0;
+}
+
+.contenedor p {
+    margin: 8px 0 0 0;
+    color: #2c2c2c;
+}
+
+.seccion-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    background-color: #F2F7FF;
+    border-radius: 12px;
+    text-align: center;
+    padding: 32px 0;
+}
+
+.seccion-principal h1 {
+    font-size: 48px;
+    font-weight: 600;
+    width: 800px;
+}
+
+.seccion-principal p {
+    font-size: 16px;
+}
+
+.seccion-principal img {
+    border: 14px solid #F7F9FF;
+    border-radius: 12px;
+    width: 800px;
+    height: 400px;
+}
+
+.seccion-informativa {
+    padding: 48px 0;
+}
+
+.seccion-informativa h2 {
+    width: 400px;
+    margin-bottom: 12px;
+    font-size: 32px;
+}
+
+.texto-seccion {
+    font-size: 16px;
+    color: #505050;
+    margin: 8px 0;
+}
+
+.informacion-destinatarios {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+.tarjeta-destinatario {
+    border: 2px solid #EBEEF4;
+    width: 430px;
+    padding: 24px;
+    margin: 14px 0;
+    border-radius: 12PX;
+}
+
+.icono-tarjeta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #EEF6FF;
+    width: 30px;
+    height: 30px;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+.titulo-tarjeta {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.texto-tarjeta {
+    font-size: 14px;
+}
+
+.tarjetas_informacion {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 18px;
+}
+
+.tarjetas_informacion img {
+    width: 100%;
+    height: 250px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.tarjeta-informacion-web {
+    border: 2px solid #EBEEF4;
+    height: 350px;
+    width: 50%;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.datos-web {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #F1F6FF;
+    height: 250px;
+    width: 100%;
+    margin-bottom: 32px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.titulo-numero {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.titulo-numero span {
+    color: #006096;
+}
+
+.texto-datos {
+    font-size: 14px;
+}
+
+.seccion-preguntas {
+    text-align: center;
+}
+
+.seccion-preguntas h2 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.texto-seccion_preguntas {
+    font-size: 16px;
+    color: #505050;
+}
+
+.contenedor-preguntas {
+    margin: 0 auto;
+    width: 50%;
+}
+
+.tarjeta-preguntas {
+    text-align: start;
+    margin: 14px auto;
+    padding: 12px;
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+}
+
+.seccion-final {
+    background-color: #F1F6FF;
+    padding: 32px;
+    margin-top: 48px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.seccion-final h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #FFFFFE;
+    padding: 12px 200px;
+    font-size: 14px;
+    color: #505050;
+    border-top: 2px solid #EBEEF4;
+}
+
+footer img {
+    width: 50px;
+    height: 50px;
+}
+
+footer div {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* ESTILO LOGIN Y REGISTRO */
+.ayuda {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.ayuda img {
+    width: 16px;
+    height: 16px;
+}
+
+.contenerdor-login_registro {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formulario-login_registro {
+    padding: 32px 48px;
+    border: 2px solid #EEF6FF;
+    border-radius: 12px;
+    width: max-content;
+    height: max-content;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.formulario-login_registro p {
+    text-align: center;
+}
+
+.formulario-login_registro h2 {
+    text-align: center;
+}
+
+.formulario-login_registro p {
+    color: #505050;
+}
+
+.campos-formulario {
+    padding: 16px 0;
+    border-bottom: 2px solid #EBEEF4;
+}
+
+.campos-formulario label, a, p {
+    font-size: 14px;
+}
+
+.campo-correo_electronico {
+    display: block;
+    padding: 12px 0;
+}
+
+.input-correo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 2px solid #EBEEF4;
+    padding: 8px 12px;
+    border-radius: 12px;
+    margin: 8px 0;
+}
+
+.input-correo input {
+    outline: none;
+    border: none;
+    width: 100%;
+}
+
+.input-correo img {
+    width: 18px;
+    height: 18px;
+}
+
+.campo-contrasena {
+    display: block;
+    padding: 12px 0;
+}
+
+.etiqueta-olvide_contrasena {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.etiqueta-olvide_contrasena a {
+    text-decoration: none;
+    color: #006096;
+}
+
+.input-contrasena {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid #EBEEF4;
+    padding: 8px 12px;
+    border-radius: 12px;
+    margin: 8px 0;
+}
+
+.input-contrasena div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding-right: 12px;
+}
+
+.input-contrasena input {
+    outline: none;
+    border: none;
+    width: 100%;
+}
+
+.input-contrasena img {
+    width: 18px;
+    height: 18px;
+}
+
+.input-contrasena button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+}
+
+#btn-iniciar_sesion {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    background-color: #006096;
+    color: #FFFFFE;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 12px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+#btn-iniciar_sesion:hover {
+    background-color: #007ABD;
+}
+
+.pie-formulario {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 4px 0;
+}
+
+.pie-formulario a {
+    text-decoration: none;
+    color: #006096;
+    font-weight: bold;
+}
+
+/* Registro */
+.tab-tipo_perfil {
+    padding-top: 12px;
+}
+.tab-tipo_perfil div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #F2F7FF;
+    border-radius: 12px;
+    padding: 8px 12px;
+    margin: 12px 0;
+}
+
+.tab-tipo_perfil button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    padding: 4px 8px;
+    border: none;
+    border-radius: 12px;
+    background-color: transparent;
+    gap: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.tab-tipo_perfil button:hover {
+    background-color: #FFFFFE;
+}
+
+.tab-tipo_perfil button.active {
+    background-color: #FFFFFE;
+    color: #006096;
+}
+
+.campos-formulario-registro {
+    padding: 16px 0;
+    border-bottom: 2px solid #EBEEF4;
+}
+
+.campos-formulario-registro label, a, p {
+    font-size: 14px;
+}
+
+
+.campo-nombre_completo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 0;
+}
+
+.input-contrasena-registrar {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-nombre_completo input {
+    outline: none;
+    border: 2px solid #EBEEF4;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.input-contrasena-registrar input {
+    outline: none;
+    border: 2px solid #EBEEF4;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.campo-contrasena_registrar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+#btn-crear_cuenta {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    background-color: #006096;
+    color: #FFFFFE;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 12px;
+    margin-top: 14px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+#btn-crear_cuenta:hover {
+    background-color: #007ABD;
+}
+
+.pie-formulario_registro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 4px 0;
+}
+
+.pie-formulario_registro a {
+    text-decoration: none;
+    color: #006096;
+    font-weight: bold;
+}
+
+/* ESTILO DE PANTALLA VACANTES */
+.encabezado-texto {
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+}
+
+.encabezado-texto p {
+    margin: 4px 0 0 0;
+    color: #505050;
+    font-size: 16px;
+}
+
+.vacantes_disponibles {
+    font-size: 18px;
+    font-weight: 400;
+    color: #787f82;
+}
+
+/* Seccion de filtros */
+
+.filtros-vacantes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #EBEEF4;
+    padding: 16px;
+    border-radius: 12px;
+    margin: 24px 0;
+}
+
+.filtros-vacantes div p {
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #505050;
+}
+
+.filtros-vacantes div select {
+    width: 200px;
+    padding: 8px 8px;
+    border-radius: 8px;
+    border: 2px solid #EBEEF4;
+    color: #787f82;
+}
+
+.input-busqueda {
+    display: flex;
+    align-items: center;
+    border: 2px solid #EBEEF4;
+    border-radius: 8px;
+    padding: 8px;
+    gap: 8px;
+}
+
+.input-busqueda input {
+    outline: none;
+    border: none;
+}
+
+.input-busqueda img {
+    width: 18px;
+    height: 18px;
+}
+
+.filtros-vacantes button {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid #EBEEF4;
+    background-color: transparent;
+    margin-top: 26px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.filtros-vacantes button:hover {
+    background-color: #EBEEF4;
+}
+
+/* Seccion de lista de vacantes */
+.seccion-vacantes {
+    display: flex;
+    justify-content: space-between;
+}
+
+.lista-vacantes {
+    border: 2px solid #006096;
+    width: 500px;
+    padding: 8px 18px;
+    border-radius: 12px;
+    height: max-content;
+}
+
+.encabezado-tarjeta-vacante {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.encabezado-tarjeta-vacante p {
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.nombre_empresa {
+    color: #787f82;
+}
+
+.filtros {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.tipo-empleo {
+    background-color: #F7F9FF;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+.categoria {
+    background-color: #EEF6FF;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+/* Seccion informacion de vacante */
+.informacion-vacante {
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    padding: 18px 32px;
+    width: 800px;
+}
+
+.encabezado-informacion_vacante {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #EBEEF4;
+    padding: 8px 0;
+}
+
+.categoria-empleo_vacante {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.nombre-empresa_vacante p {
+    color: #006096;
+}
+
+.precio-modalida_vacante {
+    font-size: 14px;
+    text-align: start;
+    color: #505050;
+}
+
+.precio {
+    text-align: end;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.descripcion_vacante h3, p {
+    margin: 12px 0;
+}
+
+.descripcion_vacante p {
+    font-size: 16px;
+    color: #505050;
+}
+
+.contenido_vacante div {
+    margin: 12px 0;
+    padding: 6px 0;
+}
+
+.requisitos_vacante ul {
+    margin: 8px 14px;
+}
+
+.requisitos_vacante li {
+    color: #505050;
+}
+
+.final_vacante {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #EBEEF4;
+    padding: 12px 0;
+}
+
+.final_vacante {
+    font-size: 14px;
+}
+
+.final_vacante button {
+    width: 150px;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    background-color: #006096;
+    color: #F7F9FF;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.final_vacante button:hover {
+    background-color: #007ABD;
+}
+
+/* ESTILO DE PANTALLA MIS POSTULACIONES */
+.tarjetas-estado_postulacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    padding: 12px 0;
+}
+
+.tarjetas-estado_postulacion div {
+    border: 2px solid #EBEEF4;
+    padding: 14px 18px;
+    width: 300px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.cantidad_postulacion {
+    font-size: 24px;
+}
+
+#cantidad-en_revision {
+    color: #006096;
+}
+
+.filtro-estado_postulacion {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 12px 0;
+}
+
+.filtro-estado_postulacion button {
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    background-color: transparent;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.filtro-estado_postulacion button.active {
+    background-color: #006096;
+    color: #F7F9FF;
+    border: none;
+}
+
+.filtro-estado_postulacion button:hover {
+    background-color: #EBEEF4;
+}
+
+.tabla-mis_postulaciones {
+    width: 100%;
+    height: max-content;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    margin-top: 24px;
+}
+
+.tabla-mis_postulaciones thead th {
+    background-color: #F7F9FF;
+    color: #505050;
+    font-weight: 600;
+    text-align: start;
+    padding: 12px 16px;
+    border-bottom: 1px solid #EBEEF4;
+}
+
+.tabla-mis_postulaciones tbody td {
+    padding: 12px 16px;
+    text-align: start;
+    border-top: 1px solid #EBEEF4;
+}
+
+.estado-postulacion {
+    width: 100px;
+    text-align: center;
+    padding: 4px;
+    border-radius: 12px;
+    background-color: #EEF6FF;
+}
+
+.tabla-mis_postulaciones tbody button {
+    padding: 8px 12px;
+    background-color: transparent;
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.tabla-mis_postulaciones tbody button:hover {
+    background-color: #EEF6FF;
+}
+
+/* ESTILO DE PANTALLA EMPRESAS */
+.empresas_registradas {
+    font-size: 18px;
+    font-weight: 400;
+    color: #787f82;
+}
+
+/* Seccion de filtros */
+
+.filtros-empresas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #EBEEF4;
+    padding: 16px;
+    border-radius: 12px;
+    margin: 24px 0;
+}
+
+.filtros-empresas div label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #505050;
+    margin-bottom: 4px;
+}
+
+.filtros-empresas div select {
+    width: 450px;
+    padding: 8px 8px;
+    border-radius: 8px;
+    border: 2px solid #EBEEF4;
+    color: #787f82;
+}
+
+.input-busqueda_empresa {
+    display: flex;
+    align-items: center;
+    border: 2px solid #EBEEF4;
+    border-radius: 8px;
+    padding: 8px 12px;
+    gap: 8px;
+    width: 500px;
+}
+
+.input-busqueda_empresa input {
+    outline: none;
+    border: none;
+    width: 100%;
+}
+
+.input-busqueda_empresa img {
+    width: 18px;
+    height: 18px;
+}
+
+/* Seccion de lista de empresas */
+.seccion-empresas {
+    display: flex;
+    justify-content: space-between;
+}
+
+.lista-empresas {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: max-content;
+}
+
+.tarjeta-empresa {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #006096;
+    width: 500px;
+    padding: 12px 18px;
+    border-radius: 12px;
+}
+
+.avatar-empresa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #EEF6FF;
+    width: 20px;
+    height: 20px;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.avatar-empresa p {
+    font-size: 24px;
+    margin: 0;
+    font-weight: lighter;
+    color: #006096;
+}
+
+.avatar-nombre_empresa {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.encabezado-tarjeta-empresa h3 {
+    font-size: 18px;
+    color: #1F2937;
+}
+
+.encabezado-tarjeta-empresa p {
+    font-size: 14px;
+    margin-top: 4px;
+    color: #505050;
+}
+
+.cantidad-vacante {
+    background-color: #F2F7FF;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+/* Seccion informacion de empresa */
+.informacion-empresa {
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    padding: 18px 32px;
+    width: 800px;
+}
+
+.encabezado-informacion_empresa {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #EBEEF4;
+    padding: 12px 0;
+    gap: 14px;
+}
+
+.avatar-informacion_empresa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #EEF6FF;
+    width: 40px;
+    height: 40px;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: 500;
+    color: #006096;
+}
+
+.avatar-informacion_empresa p {
+    font-size: 24px;
+    font-weight: 500;
+    color: #006096;
+    margin: 0;
+}
+
+.nombre-verificaion_empresa {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nombre-verificaion_empresa h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.sub-texto-nombre_empresa {
+    margin: 8px 0 0 0;
+}
+
+.verificacion {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    background-color: #EEF6FF;
+    border-radius: 12px;
+    height: 20px;
+    padding: 2px 8px;
+}
+
+.verificacion p {
+    margin: 0;
+}
+
+.verificacion img {
+    width: 14px;
+    height: 14px;
+}
+
+.contenido_empresa div {
+    padding: 12px 0;
+}
+
+.descripcion_empresa h3, p {
+    margin: 12px 0;
+}
+
+.descripcion_empresa p {
+    color: #505050;;
+}
+
+.contacto_empresa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.contacto_empresa div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    border: 2px solid #EBEEF4;
+    background-color: #F7F9FF;
+    padding: 18px;
+    height: 50px;
+    border-radius: 12px;
+    gap: 8px;
+    font-size: 14px;
+    color: #505050;
+}
+
+.contacto_empresa p {
+    margin: 0;
+}
+
+.sitio-web a {
+    text-decoration: none;
+    color: #006096;
+    font-size: 16px;
+}
+
+.correo {
+    font-size: 16px;
+    color: #2c2c2c;
+}
+
+.final_empresa {
+    padding: 12px 0;
+}
+
+.final_empresa {
+    font-size: 14px;
+}
+
+.encabezado-final_empresa {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.vacante_activa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    margin: 12px 0;
+}
+
+.vacante_activa p {
+    margin: 4px 0 0 0;
+    color: #505050;
+}
+
+.final_empresa button {
+    width: 150px;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    background-color: #006096;
+    color: #F7F9FF;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.final_empresa button:hover {
+    background-color: #007ABD;
+}
+
+/* ESTILO DE PANTALLA PANEL EMPRESA */
+.publicar_vacante button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #006096;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    color: #FFFFFE;
+    font-weight: bold;
+    gap: 4px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.publicar_vacante button:hover {
+    background-color: #007ABD;
+}
+
+.tarjetas-estados {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    gap: 14px;
+}
+
+.tarjetas-estados div {
+    border: 2px solid #EBEEF4;
+    padding: 14px 18px;
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.cantidad_datos {
+    font-size: 24px;
+}
+
+#cantidad-vacantes_activas {
+    color: #006096;
+}
+
+.tab-menu {
+    display: flex;
+    align-items: center;
+    border: 2px solid #EBEEF4;
+    background-color: #F2F7FF;
+    width: max-content;
+    padding: 4px 12px;
+    gap: 8px;
+    border-radius: 12px;
+}
+
+.tab-menu button {
+    border: none;
+    background-color: transparent;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #505050;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.tab-menu button.active {
+    background-color: #FFFFFE;
+    color: #006096;
+}
+
+.tab-menu button:hover {
+    background-color: #FFFFFE;
+}
+
+.tabla-vacantes {
+    width: 100%;
+    height: max-content;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    margin-top: 24px;;
+}
+
+.tabla-vacantes thead th {
+    background-color: #F7F9FF;
+    text-align: start;
+    padding: 12px 16px;
+    border-bottom: 1px solid #EBEEF4;
+    color: #505050;
+}
+
+.tabla-vacantes tbody td {
+    padding: 12px 16px;
+    text-align: start;
+    border-top: 1px solid #EBEEF4;
+}
+
+.tabla-vacantes tbody p {
+    margin: 4px 0 0 0;
+    font-size: 14px;
+    color: #2c2c2c;
+}
+
+.estado-vacantes {
+    width: 100px;
+    text-align: center;
+    padding: 4px;
+    border-radius: 12px;
+    background-color: #EEF6FF;
+}
+
+.tabla-vacantes tbody button {
+    padding: 8px 12px;
+    background-color: transparent;
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.tabla-vacantes tbody button:hover {
+    background-color: #EEF6FF;
+}
+
+#btn-eliminar {
+    color: #cc0000;
+    transition: background-color 0.3s ease-in-out;
+}
+
+#btn-eliminar:hover {
+    background-color: #cc0000;
+    color: #FFFFFE;
+}
+
+/* ESTILO PANTALLA PANEL ADMIN */
+.generar_reporte button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #006096;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    color: #FFFFFE;
+    font-weight: bold;
+    gap: 4px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.generar_reporte button:hover {
+    background-color: #007ABD;
+}
+
+.tarjetas-admin_datos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    gap: 14px;
+}
+
+.tarjetas-admin_datos div {
+    border: 2px solid #EBEEF4;
+    padding: 14px 18px;
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.admin_datos {
+    font-size: 24px;
+}
+
+#cantidad-vacantes_activas {
+    color: #006096;
+}
+
+.tab-menu_admin {
+    display: flex;
+    align-items: center;
+    border: 2px solid #EBEEF4;
+    background-color: #F2F7FF;
+    width: max-content;
+    padding: 4px 12px;
+    gap: 8px;
+    border-radius: 12px;
+}
+
+.tab-menu_admin button {
+    border: none;
+    background-color: transparent;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #505050;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.tab-menu_admin button.active {
+    background-color: #FFFFFE;
+    color: #006096;
+}
+
+.tab-menu_admin button:hover {
+    background-color: #FFFFFE;
+}
+
+.filtro-crear_categoria {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #EBEEF4;
+    padding: 16px;
+    border-radius: 12px;
+    margin: 24px 0;
+}
+
+.filtros-categorias {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.filtros-categorias div select {
+    width: 450px;
+    padding: 8px 8px;
+    border-radius: 8px;
+    border: 2px solid #EBEEF4;
+    color: #787f82;
+}
+
+.input-busqueda_categoria {
+    display: flex;
+    align-items: center;
+    border: 2px solid #EBEEF4;
+    border-radius: 8px;
+    padding: 8px 12px;
+    gap: 8px;
+    width: 500px;
+}
+
+.input-busqueda_categoria input {
+    outline: none;
+    border: none;
+    width: 100%;
+}
+
+.input-busqueda_categoria img {
+    width: 18px;
+    height: 18px;
+}
+
+.crear-categoria {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.crear-categoria input {
+    outline: none;
+    border: 2px solid #EBEEF4;
+    border-radius: 8px;
+    padding: 8px 12px;
+    width: 100%;
+}
+
+.crear-categoria button {
+    background-color: #006096;
+    padding: 8px 12px;
+    border-radius: 12px;
+    border: none;
+    color: #FFFFFE;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.crear-categoria button:hover {
+    background-color: #007ABD;
+}
+
+.tabla-categorias {
+    width: 100%;
+    height: max-content;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    margin-top: 24px;;
+}
+
+.tabla-categorias thead th {
+    background-color: #F7F9FF;
+    text-align: start;
+    padding: 12px 16px;
+    border-bottom: 1px solid #EBEEF4;
+    color: #505050;
+}
+
+.tabla-categorias tbody td {
+    padding: 12px 16px;
+    text-align: start;
+    border-top: 1px solid #EBEEF4;
+}
+
+.tabla-categorias tbody p {
+    margin: 4px 0 0 0;
+    font-size: 14px;
+    color: #2c2c2c;
+}
+
+.estado-categorias {
+    width: 100px;
+    text-align: center;
+    padding: 4px;
+    border-radius: 12px;
+    background-color: #EEF6FF;
+}
+
+.tabla-categorias tbody button {
+    padding: 8px 12px;
+    background-color: transparent;
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.tabla-categorias tbody button:hover {
+    background-color: #EEF6FF;
+}
+
+#btn-eliminar-categoria {
+    color: #cc0000;
+    transition: background-color 0.3s ease-in-out;
+}
+
+#btn-eliminar-categoria:hover {
+    background-color: #cc0000;
+    color: #FFFFFE;
+}
