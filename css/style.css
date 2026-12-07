@@ -365,14 +365,11 @@ footer div {
 
 .formulario-login_registro p {
     text-align: center;
+    color: #505050
 }
 
 .formulario-login_registro h2 {
     text-align: center;
-}
-
-.formulario-login_registro p {
-    color: #505050;
 }
 
 .campos-formulario {
@@ -382,6 +379,7 @@ footer div {
 
 .campos-formulario label, a, p {
     font-size: 14px;
+    color: #787f82;
 }
 
 .campo-correo_electronico {
@@ -488,7 +486,7 @@ footer div {
     align-items: center;
     justify-content: center;
     gap: 4px;
-    padding: 4px 0;
+    padding: 12px 0;
 }
 
 .pie-formulario a {
@@ -497,9 +495,14 @@ footer div {
     font-weight: bold;
 }
 
+.pie-formulario p {
+    margin: 0;
+}
+
 /* Registro */
 .tab-tipo_perfil {
     padding-top: 12px;
+    margin-top: 12px;
 }
 .tab-tipo_perfil div {
     display: flex;
@@ -509,6 +512,11 @@ footer div {
     border-radius: 12px;
     padding: 8px 12px;
     margin: 12px 0;
+}
+
+.tab-tipo_perfil label {
+    font-size: 14px;
+    color: #787f82;
 }
 
 .tab-tipo_perfil button {
@@ -536,20 +544,19 @@ footer div {
 }
 
 .campos-formulario-registro {
-    padding: 16px 0;
+    padding: 12px 0;
     border-bottom: 2px solid #EBEEF4;
 }
 
 .campos-formulario-registro label, a, p {
     font-size: 14px;
+    color: #787f82;
 }
-
 
 .campo-nombre_completo {
     display: flex;
     flex-direction: column;
     gap: 8px;
-    padding: 12px 0;
 }
 
 .input-contrasena-registrar {
@@ -602,13 +609,17 @@ footer div {
     align-items: center;
     justify-content: center;
     gap: 4px;
-    padding: 4px 0;
+    padding: 12px 0;
 }
 
 .pie-formulario_registro a {
     text-decoration: none;
     color: #006096;
     font-weight: bold;
+}
+
+.pie-formulario_registro p {
+    margin: 0;
 }
 
 /* ESTILO DE PANTALLA VACANTES */
@@ -1567,4 +1578,231 @@ footer div {
 #btn-eliminar-categoria:hover {
     background-color: #cc0000;
     color: #FFFFFE;
+}
+
+/* ESTILO DE PANTALLA PERFIL ESTUDIANTE */
+.editar-perfil button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: 2px solid #EBEEF4;
+    padding: 12px;
+    border-radius: 12px;
+    color: #505050;
+    font-weight: bold;
+    gap: 4px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.editar-perfil button:hover {
+    background-color: #F2F7FF;
+}
+
+.contenedor-perfil {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.nombre-hoja_vida {
+    border: 2px solid #EBEEF4;
+    width: max-content;
+    height: max-content;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.avatar-nombre {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 2px solid #EBEEF4;
+}
+
+.avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #BFDDFD;
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+    padding: 12px;
+}
+
+.avatar p {
+    margin: 0;
+    font-size: 24px;
+    color: #006096;
+}
+
+.nombre-carrera {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nombre-carrera p {
+    margin: 4px 0 0 0;
+    font-size: 14px;
+    color: #505050;
+}
+
+.contenedor-hoja_vida {
+    width: 100%;
+    padding: 8px 0;
+}
+
+.contenedor-hoja_vida p {
+    font-size: 14px;
+    color: #505050;
+}
+
+.hoja_vida-btn_cambiar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #EBEEF4;
+    border-radius: 12px;
+    padding: 8px 12px;
+    background-color: #F7F9FF;
+    gap: 4px;
+    margin-top: 12px;
+}
+
+.hoja_vida {
+    display: flex;
+    align-items: center;
+}
+
+.hoja_vida p {
+    margin: 4px 0 0 0;
+    color: #505050;
+}
+
+.hoja_vida-btn_cambiar button {
+    border: 2px solid #EBEEF4;
+    padding: 4px 8px;
+    border-radius: 12px;
+    background-color: #FFFFFE;
+}
+
+/* Seccion datos personales */
+.contenedor-datos_personales {
+    flex: 1;
+    border: 2px solid #EBEEF4;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+.nombre-correo, .carrera-situacion_academica 
+, .ciudad-disponibilidad{
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    gap: 24px;
+}
+
+.campo-nombre, .campo-correo
+, .campo-carrera, .campo-situacion_academica, 
+.campo-ciudad, .campo-disponibilidad
+, .campo-resumen_profesional, .contendor-habilidades, .campo-resumen_profesional {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.formulario-datos_personales {
+    padding: 12px 0;
+    border-bottom: 2px solid #EBEEF4;
+}
+
+.formulario-datos_personales input, select, textarea {
+    border: 2px solid #EBEEF4;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.formulario-datos_personales label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #787f82;
+}
+
+.contendor-habilidades {
+    padding: 16px 0;
+}
+
+.contendor-habilidades label {
+    font-size: 18px;
+    font-weight: bold;
+    color: #505050;
+}
+
+.contendor-habilidades input {
+    border: 2px solid #EBEEF4;
+    padding: 8px 12px;
+    border-radius: 12px;
+    width: 200px;
+}
+
+.contendor-habilidades button {
+    background-color: #FFFFFE;
+    border: 2px solid #EBEEF4;
+    padding: 8px 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.contendor-habilidades button:hover {
+    background-color: #F7F9FF;
+}
+
+.btns-accion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+#btn-eliminar_perfil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cc0000;
+    background-color: #FFFFFE;
+    border: 2px solid #EBEEF4;
+    cursor: pointer;
+    border-radius: 12px;
+    padding: 12px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+#btn-eliminar_perfil:hover {
+    background-color: #cc0000;
+    color: #FFFFFE;
+    border-color: #cc0000;
+}
+
+#btn-guardar_cambios {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFE;
+    background-color: #006096;
+    border: none;
+    cursor: pointer;
+    border-radius: 12px;
+    padding: 12px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+#btn-guardar_cambios:hover {
+    background-color: #007ABD;
 }

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolsa de Empleo</title>
+    <link rel="shortcut icon" href="../imagenes/Logo/UGLOGO.png" type="image/x-icon">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div class="logo_nombre">
+            <div class="logo">
+                <img src="../imagenes/Logo/UGLOGO.png" alt="logo">
+            </div>
+            <div class="nombre">
+                <p class="texto_logo">Bolsa de Empleo</p>
+                <p class="sub_texto_logo">Universitario</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../pantallas_estudiante/buscador_vacantes.html">Vacantes</a></li>
+                <li><a href="../pantallas_estudiante/mis_postulaciones.html">Mis Postulaciones</a></li>
+                <li><a href="../pantallas_estudiante/empresas.html">Empresas</a></li>
+                <li><a href="../pantallas_estudiante/mi_perfil_estudiante.html" class="nav-link active">Mi Perfil</a></li>
+            </ul>
+        </nav>
+        <div class="btns-autenticacion">
+            <a class="btn-iniciar_sesion" href="../autenticacion/iniciar_sesion.html">Iniciar sesión</a>
+            <a class="btn-registrarse" href="../autenticacion/registrarse.html">Crear cuenta</a>
+        </div>
+    </header>
+    <main class="contenedor">
+        <div class="encabezado-perfil">
+            <h1>Mi perfil profesional</h1>
+            <div class="encabezado-texto">
+                <p>
+                Mantéen actualizado tu información académica, habilidades y hoja de vida para postular a vacantes.
+                </p>
+                <div class="editar-perfil">
+                    <button type="button" id="btn-editar-perfil">
+                        <img src="../iconos/editar.svg" alt="editar-perfil">
+                        Editar Perfil
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="contenedor-perfil">
+            <div class="nombre-hoja_vida">
+                <div class="avatar-nombre">
+                    <div class="avatar">
+                        <p>ML</p>
+                    </div>
+                    <div class="nombre-carrera">
+                        <h4>Fernanda Reyes Ponde</h4>
+                        <p>Estudiante Ingeniería en Sistemas</p>
+                    </div>
+                </div>
+                <div class="contenedor-hoja_vida">
+                    <p>Hoja de vida (PDF)</p>
+                    <div class="hoja_vida-btn_cambiar">
+                        <div class="hoja_vida">
+                            <img src="../iconos/hoja_vida.svg" alt="hoja_vida">
+                            <p>Vacio</p>
+                        </div>
+                        <button type="button" id="btn-cambiar-hoja_vida">Cambiar</button>
+                    </div>
+                </div>
+            </div>
+            <div class="contenedor-datos_personales">
+                <h2>Datos Personales y académicos</h2>
+                <form action="" class="formulario-datos_personales">
+                    <div class="nombre-correo">
+                        <div class="campo-nombre">
+                            <label for="nombre-completo">Nombre completo</label>
+                            <input type="text" name="nombre-completo" id="nombre-completo" placeholder="Maria Reyes Ponce">
+                        </div>
+                        <div class="campo-correo">
+                            <label for="correo-institucional">Correo institucional</label>
+                            <input type="email" name="correo-institucional" id="correo-institucional" placeholder="fernanda.reyes@universidad.edu.ec">
+                        </div>
+                    </div>
+                    <div class="carrera-situacion_academica">
+                        <div class="campo-carrera">
+                            <label for="carrera">Carrera</label>
+                            <input type="text" name="carrera" id="carrera" placeholder="Ingeniería en Sistemas">
+                        </div>
+                        <div class="campo-situacion_academica">
+                            <label for="semestre">Situación académica</label>
+                            <select name="semestre" id="semestre">
+                                <option value="octavo semestre">Estudiante (8 semestre)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="ciudad-disponibilidad">
+                        <div class="campo-ciudad">
+                            <label for="ciudad">Ciudad</label>
+                            <input type="text" name="ciudad" id="ciudad" placeholder="Quito">
+                        </div>
+                        <div class="campo-disponibilidad">
+                            <label for="disponibilidad">Disponibilidad</label>
+                            <select name="disponibilidad" id="disponibilidad">
+                                <option value="parcial">Tiempo parcial (pasantia)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="campo-resumen_profesional">
+                        <label for="resumen_profesional">Resumen profesional</label>
+                        <textarea name="resumen_profesional" id="resumen_profesional" 
+                            placeholder= "Estudiante de octavo semestre de Ingeniería en Sistemas con interés en desarrollo frontend, accesibilidad web y trabajo en equipo âgiles.">
+                        </textarea>
+                    </div>
+                </form>
+                <div class="contendor-habilidades">
+                    <label for="habilidades">Habilidades clave</label>
+                    <div class="habilidades-seleccionadas"></div>
+                    <div class="campo-habilidades">
+                        <input type="text" name="habilidades" id="habilidades" placeholder="Agregar habilidades">
+                        <button type="button" id="btn-agregar_habilidades">Agregar</button>
+                    </div>
+                </div>
+                <div class="btns-accion">
+                    <button type="button" id="btn-eliminar_perfil">Eliminar Perfil</button>
+                    <button type="button" id="btn-guardar_cambios">Guardar cambios</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <img src="../imagenes/Logo/UGLOGO.png" alt="logo">
+            <p>Bolsa de Empleo Universitaria | Plataforma para estudiantes, graduados y empresas</p>
+        </div>
+        <p>Soporte: empleos@ug.edu.ec</p>
+    </footer>
+</body>
+</html>
