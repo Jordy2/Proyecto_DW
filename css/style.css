@@ -467,17 +467,25 @@ footer div {
 #btn-iniciar_sesion {
     width: 100%;
     border: none;
-    border-radius: 12px;
-    background-color: #006096;
-    color: #FFFFFE;
     font-weight: bold;
     font-size: 14px;
-    cursor: pointer;
-    padding: 12px;
     transition: background-color 0.3s ease-in-out;
 }
 
-#btn-iniciar_sesion:hover {
+#btn-iniciar_sesion a {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    text-decoration: none;
+    color: #FFFFFE;
+    background-color: #006096;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#btn-iniciar_sesion a:hover {
     background-color: #007ABD;
 }
 
@@ -589,18 +597,26 @@ footer div {
 #btn-crear_cuenta {
     width: 100%;
     border: none;
-    border-radius: 12px;
-    background-color: #006096;
-    color: #FFFFFE;
     font-weight: bold;
     font-size: 14px;
-    cursor: pointer;
-    padding: 12px;
     margin-top: 14px;
     transition: background-color 0.3s ease-in-out;
 }
 
-#btn-crear_cuenta:hover {
+#btn-crear_cuenta a {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    text-decoration: none;
+    color: #FFFFFE;
+    background-color: #006096;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#btn-crear_cuenta a:hover {
     background-color: #007ABD;
 }
 
